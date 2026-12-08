@@ -49,6 +49,6 @@ Item commands:
 
 Other commands:
 
-- Fight an enemy: ```fight object```
+- Fight an enemy: ```fight object``` (may need to fight multiple times to defeat an enemy)
 - Get player's health, attack, and defense values: ```info```
 - Quit game: ```quit```
